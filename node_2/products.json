@@ -1,0 +1,484 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "title": "Wireless Mechanical Keyboard",
+      "description": "Compact 75% mechanical keyboard with hot-swappable switches and RGB backlighting.",
+      "category": "Electronics",
+      "brand": "KeyCraft",
+      "price": 89.99,
+      "discountPercentage": 10,
+      "stock": 42,
+      "rating": 4.7,
+      "tags": [
+        "computer",
+        "accessories",
+        "wireless"
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Ergonomic Mesh Desk Chair",
+      "description": "Adjustable lumbar support office chair with breathable mesh back and 3D armrests.",
+      "category": "Furniture",
+      "brand": "WorkWell",
+      "price": 249.5,
+      "discountPercentage": 15,
+      "stock": 18,
+      "rating": 4.5,
+      "tags": [
+        "office",
+        "ergonomic",
+        "furniture"
+      ]
+    },
+    {
+      "id": 3,
+      "title": "27-Inch 4K IPS Monitor",
+      "description": "Ultra HD monitor with 99% sRGB color accuracy and USB-C power delivery.",
+      "category": "Electronics",
+      "brand": "Dell",
+      "price": 549,
+      "discountPercentage": 5,
+      "stock": 9,
+      "rating": 4.8,
+      "tags": [
+        "computer",
+        "display",
+        "premium"
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Noise-Canceling Over-Ear Headphones",
+      "description": "Wireless Bluetooth headphones with active noise cancellation and 35-hour battery life.",
+      "category": "Electronics",
+      "brand": "SoundWave",
+      "price": 199,
+      "discountPercentage": 12,
+      "stock": 35,
+      "rating": 4.6,
+      "tags": [
+        "audio",
+        "wireless",
+        "headphones"
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Pro Laptop 15-Inch",
+      "description": "High-performance laptop with 16GB RAM, 512GB NVMe SSD, and aluminum chassis.",
+      "category": "Electronics",
+      "brand": "Samsung",
+      "price": 899.99,
+      "discountPercentage": 8,
+      "stock": 12,
+      "rating": 4.9,
+      "tags": [
+        "computer",
+        "laptop",
+        "premium"
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Wireless Ergonomic Mouse",
+      "description": "Rechargeable vertical mouse designed to reduce wrist strain during long work sessions.",
+      "category": "Electronics",
+      "brand": "LogiTechX",
+      "price": 45,
+      "discountPercentage": 10,
+      "stock": 60,
+      "rating": 4.4,
+      "tags": [
+        "computer",
+        "accessories",
+        "wireless"
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Electric Standing Desk",
+      "description": "Height-adjustable dual-motor standing desk with memory presets and solid oak top.",
+      "category": "Furniture",
+      "brand": "WorkWell",
+      "price": 420,
+      "discountPercentage": 18,
+      "stock": 7,
+      "rating": 4.7,
+      "tags": [
+        "office",
+        "furniture",
+        "ergonomic"
+      ]
+    },
+    {
+      "id": 8,
+      "title": "USB-C Multiport Hub",
+      "description": "7-in-1 aluminum adapter with 4K HDMI, 100W PD charging, and SD card reader.",
+      "category": "Electronics",
+      "brand": "ConnectPro",
+      "price": 34.99,
+      "discountPercentage": 5,
+      "stock": 85,
+      "rating": 4.3,
+      "tags": [
+        "computer",
+        "accessories",
+        "adapter"
+      ]
+    },
+    {
+      "id": 9,
+      "title": "1080p Full HD Webcam",
+      "description": "Auto-focus streaming webcam with dual stereo microphones and privacy cover.",
+      "category": "Electronics",
+      "brand": "ClearView",
+      "price": 59.99,
+      "discountPercentage": 15,
+      "stock": 28,
+      "rating": 4.5,
+      "tags": [
+        "computer",
+        "streaming",
+        "camera"
+      ]
+    },
+    {
+      "id": 10,
+      "title": "1TB Portable NVMe SSD",
+      "description": "Ultra-fast external solid-state drive with shock-resistant casing and USB 3.2 Gen 2.",
+      "category": "Electronics",
+      "brand": "Samsung",
+      "price": 115,
+      "discountPercentage": 10,
+      "stock": 50,
+      "rating": 4.8,
+      "tags": [
+        "computer",
+        "storage",
+        "portable"
+      ]
+    },
+    {
+      "id": 11,
+      "title": "Smart Fitness Watch",
+      "description": "Water-resistant smartwatch with heart rate monitoring, GPS, and 10-day battery life.",
+      "category": "Wearables",
+      "brand": "FitPulse",
+      "price": 149.99,
+      "discountPercentage": 20,
+      "stock": 33,
+      "rating": 4.4,
+      "tags": [
+        "fitness",
+        "smartwatch",
+        "wearable"
+      ]
+    },
+    {
+      "id": 12,
+      "title": "LED Desk Lamp with Wireless Charger",
+      "description": "Dimmable eye-care desk lamp with 5 color modes and built-in Qi charging pad.",
+      "category": "Home & Office",
+      "brand": "LumiLite",
+      "price": 39.5,
+      "discountPercentage": 10,
+      "stock": 47,
+      "rating": 4.6,
+      "tags": [
+        "office",
+        "lighting",
+        "charger"
+      ]
+    },
+    {
+      "id": 13,
+      "title": "Waterproof Laptop Backpack",
+      "description": "Anti-theft travel backpack fitting up to 17-inch laptops with external USB charging port.",
+      "category": "Accessories",
+      "brand": "UrbanGear",
+      "price": 54,
+      "discountPercentage": 12,
+      "stock": 64,
+      "rating": 4.7,
+      "tags": [
+        "bag",
+        "travel",
+        "laptop"
+      ]
+    },
+    {
+      "id": 14,
+      "title": "Insulated Stainless Steel Bottle",
+      "description": "Double-wall vacuum insulated 750ml water bottle that keeps drinks cold for 24 hours.",
+      "category": "Lifestyle",
+      "brand": "HydroPeak",
+      "price": 24.99,
+      "discountPercentage": 5,
+      "stock": 110,
+      "rating": 4.8,
+      "tags": [
+        "bottle",
+        "fitness",
+        "outdoor"
+      ]
+    },
+    {
+      "id": 15,
+      "title": "Aluminum Laptop Stand",
+      "description": "Foldable ventilated notebook riser compatible with 10 to 16-inch laptops.",
+      "category": "Accessories",
+      "brand": "KeyCraft",
+      "price": 29.99,
+      "discountPercentage": 8,
+      "stock": 75,
+      "rating": 4.6,
+      "tags": [
+        "computer",
+        "ergonomic",
+        "stand"
+      ]
+    },
+    {
+      "id": 16,
+      "title": "Portable Bluetooth Speaker",
+      "description": "360-degree stereo sound waterproof speaker with deep bass and 15-hour playtime.",
+      "category": "Electronics",
+      "brand": "SoundWave",
+      "price": 79,
+      "discountPercentage": 15,
+      "stock": 40,
+      "rating": 4.5,
+      "tags": [
+        "audio",
+        "wireless",
+        "speaker"
+      ]
+    },
+    {
+      "id": 17,
+      "title": "Gaming Monitor 24-Inch 165Hz",
+      "description": "Fast IPS gaming display with 1ms response time and FreeSync support.",
+      "category": "Electronics",
+      "brand": "Dell",
+      "price": 219.99,
+      "discountPercentage": 10,
+      "stock": 22,
+      "rating": 4.7,
+      "tags": [
+        "computer",
+        "gaming",
+        "display"
+      ]
+    },
+    {
+      "id": 18,
+      "title": "65W GaN Fast Wall Charger",
+      "description": "Compact 3-port USB-C and USB-A fast charger for laptops, tablets, and phones.",
+      "category": "Electronics",
+      "brand": "VoltCore",
+      "price": 32,
+      "discountPercentage": 10,
+      "stock": 90,
+      "rating": 4.8,
+      "tags": [
+        "charger",
+        "accessories",
+        "mobile"
+      ]
+    },
+    {
+      "id": 19,
+      "title": "Smart Wi-Fi LED Light Strip",
+      "description": "5-meter RGBIC color-changing LED strip controlled via mobile app and voice assistants.",
+      "category": "Smart Home",
+      "brand": "LumiLite",
+      "price": 27.99,
+      "discountPercentage": 15,
+      "stock": 55,
+      "rating": 4.3,
+      "tags": [
+        "smart-home",
+        "lighting",
+        "rgb"
+      ]
+    },
+    {
+      "id": 20,
+      "title": "20000mAh Power Bank",
+      "description": "High-capacity portable battery pack with 22.5W fast charging and digital LED display.",
+      "category": "Electronics",
+      "brand": "VoltCore",
+      "price": 44.5,
+      "discountPercentage": 12,
+      "stock": 68,
+      "rating": 4.6,
+      "tags": [
+        "mobile",
+        "battery",
+        "portable"
+      ]
+    },
+    {
+      "id": 21,
+      "title": "USB Condenser Microphone",
+      "description": "Cardioid studio microphone with pop filter and shock mount for podcasts and calls.",
+      "category": "Electronics",
+      "brand": "ClearView",
+      "price": 69.99,
+      "discountPercentage": 10,
+      "stock": 31,
+      "rating": 4.5,
+      "tags": [
+        "audio",
+        "streaming",
+        "microphone"
+      ]
+    },
+    {
+      "id": 22,
+      "title": "Extended Gaming Mouse Pad",
+      "description": "XXL waterproof stitched-edge desk mat with smooth microfiber surface.",
+      "category": "Accessories",
+      "brand": "KeyCraft",
+      "price": 19.99,
+      "discountPercentage": 5,
+      "stock": 120,
+      "rating": 4.7,
+      "tags": [
+        "computer",
+        "gaming",
+        "accessories"
+      ]
+    },
+    {
+      "id": 23,
+      "title": "Smart Air Purifier",
+      "description": "True HEPA H13 air cleaner for bedrooms and offices with real-time air quality sensor.",
+      "category": "Smart Home",
+      "brand": "PureAir",
+      "price": 139,
+      "discountPercentage": 15,
+      "stock": 19,
+      "rating": 4.6,
+      "tags": [
+        "smart-home",
+        "appliance",
+        "health"
+      ]
+    },
+    {
+      "id": 24,
+      "title": "Digital Espresso Coffee Maker",
+      "description": "15-bar pressure espresso machine with milk frother wand and removable water tank.",
+      "category": "Kitchen",
+      "brand": "BrewMaster",
+      "price": 179.99,
+      "discountPercentage": 18,
+      "stock": 14,
+      "rating": 4.4,
+      "tags": [
+        "kitchen",
+        "coffee",
+        "appliance"
+      ]
+    },
+    {
+      "id": 25,
+      "title": "Wireless Earbuds Pro",
+      "description": "True wireless in-ear headphones with transparency mode and wireless charging case.",
+      "category": "Electronics",
+      "brand": "SoundWave",
+      "price": 99,
+      "discountPercentage": 10,
+      "stock": 48,
+      "rating": 4.5,
+      "tags": [
+        "audio",
+        "wireless",
+        "mobile"
+      ]
+    },
+    {
+      "id": 26,
+      "title": "Tablet 11-Inch 128GB",
+      "description": "Lightweight Android tablet with 2K display, quad speakers, and stylus support.",
+      "category": "Electronics",
+      "brand": "Samsung",
+      "price": 329,
+      "discountPercentage": 7,
+      "stock": 25,
+      "rating": 4.7,
+      "tags": [
+        "tablet",
+        "mobile",
+        "display"
+      ]
+    },
+    {
+      "id": 27,
+      "title": "Smart Indoor Security Camera",
+      "description": "2K pan-tilt Wi-Fi camera with night vision, motion tracking, and two-way audio.",
+      "category": "Smart Home",
+      "brand": "SafeNest",
+      "price": 49.99,
+      "discountPercentage": 20,
+      "stock": 52,
+      "rating": 4.4,
+      "tags": [
+        "smart-home",
+        "security",
+        "camera"
+      ]
+    },
+    {
+      "id": 28,
+      "title": "Ceramic Pour-Over Coffee Set",
+      "description": "Handcrafted ceramic dripper and server carafe for specialty filter coffee.",
+      "category": "Kitchen",
+      "brand": "BrewMaster",
+      "price": 36,
+      "discountPercentage": 5,
+      "stock": 38,
+      "rating": 4.8,
+      "tags": [
+        "kitchen",
+        "coffee",
+        "ceramic"
+      ]
+    },
+    {
+      "id": 29,
+      "title": "Under-Desk Cable Management Tray",
+      "description": "No-drill steel wire organizer rack for power strips and charging cables.",
+      "category": "Furniture",
+      "brand": "WorkWell",
+      "price": 26.5,
+      "discountPercentage": 10,
+      "stock": 70,
+      "rating": 4.5,
+      "tags": [
+        "office",
+        "organizer",
+        "accessories"
+      ]
+    },
+    {
+      "id": 30,
+      "title": "Workstation Laptop 16-Inch",
+      "description": "Enterprise workstation laptop with 32GB RAM, 1TB SSD, and dedicated graphics.",
+      "category": "Electronics",
+      "brand": "Dell",
+      "price": 1299,
+      "discountPercentage": 6,
+      "stock": 5,
+      "rating": 4.9,
+      "tags": [
+        "computer",
+        "laptop",
+        "premium"
+      ]
+    }
+  ]
+}
