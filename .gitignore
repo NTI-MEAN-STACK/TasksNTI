@@ -7,7 +7,8 @@ pnpm-debug.log*
 dist/
 build/
 coverage/
-.angular/cache/
+.angular/
+out-tsc/
 .cache/
 
 .env
